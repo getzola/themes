@@ -467,3 +467,6 @@
 [submodule "steadfast"]
 	path = steadfast
 	url = https://github.com/ello-lithuania/steadfast-zola.git
+[submodule "saascity-launch"]
+	path = saascity-launch
+	url = https://github.com/nyyhao/zola-saascity-launch.git
