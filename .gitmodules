@@ -470,3 +470,6 @@
 [submodule "saascity-launch"]
 	path = saascity-launch
 	url = https://github.com/nyyhao/zola-saascity-launch.git
+[submodule "void"]
+	path = void
+	url = https://github.com/1eedaegon/zola-theme-void.git
