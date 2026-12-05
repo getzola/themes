@@ -406,6 +406,9 @@
 [submodule "harmless"]
 	path = harmless
 	url = https://github.com/e4779/zola-harmless.git
+[submodule "avel"]
+	path = avel
+	url = https://github.com/kako-jun/avel.git
 [submodule "press-start"]
 	path = press-start
 	url = https://github.com/brandonhon/press-start.git
@@ -452,6 +455,27 @@
 [submodule "kawasaka"]
 	path = kawasaka
 	url = https://git.colorized.life/demo.kawasaka.net.git
+[submodule "brtl"]
+	path = brtl
+	url = https://gitlab.com/dmausyVMBCAD/brtl
+[submodule "arabesque"]
+	path = arabesque
+	url = https://github.com/ArabesqueLabs/zola-theme-arabesque.git
+[submodule "readable-resume"]
+	path = readable-resume
+	url = https://github.com/supertj/zola-readable-resume.git
+[submodule "helloblog"]
+	path = helloblog
+	url = https://github.com/Cnkrru/zola-theme-helloblog.git
+[submodule "steadfast"]
+	path = steadfast
+	url = https://github.com/ello-lithuania/steadfast-zola.git
+[submodule "saascity-launch"]
+	path = saascity-launch
+	url = https://github.com/nyyhao/zola-saascity-launch.git
+[submodule "void"]
+	path = void
+	url = https://github.com/1eedaegon/zola-theme-void.git
 [submodule "zola-kronos"]
 	path = zola-kronos
 	url = https://github.com/vermaneerajin/zola-kronos.git
