@@ -406,6 +406,9 @@
 [submodule "harmless"]
 	path = harmless
 	url = https://github.com/e4779/zola-harmless.git
+[submodule "avel"]
+	path = avel
+	url = https://github.com/kako-jun/avel.git
 [submodule "press-start"]
 	path = press-start
 	url = https://github.com/brandonhon/press-start.git
@@ -467,6 +470,12 @@
 [submodule "steadfast"]
 	path = steadfast
 	url = https://github.com/ello-lithuania/steadfast-zola.git
+[submodule "saascity-launch"]
+	path = saascity-launch
+	url = https://github.com/nyyhao/zola-saascity-launch.git
+[submodule "void"]
+	path = void
+	url = https://github.com/1eedaegon/zola-theme-void.git
 [submodule "wiki-like"]
 	path = wiki-like
 	url = https://github.com/aterenin/wiki-like.git
