@@ -476,6 +476,9 @@
 [submodule "void"]
 	path = void
 	url = https://github.com/1eedaegon/zola-theme-void.git
+[submodule "zola-kronos"]
+	path = zola-kronos
+	url = https://github.com/vermaneerajin/zola-kronos.git
 [submodule "wiki-like"]
 	path = wiki-like
 	url = https://github.com/aterenin/wiki-like.git
