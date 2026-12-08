@@ -479,3 +479,6 @@
 [submodule "zola-kronos"]
 	path = zola-kronos
 	url = https://github.com/vermaneerajin/zola-kronos.git
+[submodule "wiki-like"]
+	path = wiki-like
+	url = https://github.com/aterenin/wiki-like.git
