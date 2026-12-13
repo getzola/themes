@@ -482,3 +482,6 @@
 [submodule "wiki-like"]
 	path = wiki-like
 	url = https://github.com/aterenin/wiki-like.git
+[submodule "contrast"]
+	path = contrast
+	url = https://github.com/niklasbuschmann/contrast-zola.git
