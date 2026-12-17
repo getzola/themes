@@ -1,0 +1,22 @@
+name: add-quoteboard
+on:
+  push:
+    branches: [add-quoteboard-theme]
+    paths: [.github/workflows/add-quoteboard.yml]
+permissions:
+  contents: write
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: add-quoteboard-theme
+      - name: Add quoteboard submodule
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git submodule add https://github.com/faasss/zola-theme-quoteboard quoteboard
+          git rm .github/workflows/add-quoteboard.yml
+          git commit -m "Add quoteboard theme"
+          git push origin HEAD:add-quoteboard-theme
