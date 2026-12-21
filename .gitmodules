@@ -482,6 +482,9 @@
 [submodule "wiki-like"]
 	path = wiki-like
 	url = https://github.com/aterenin/wiki-like.git
+[submodule "inkmill"]
+	path = inkmill
+	url = https://github.com/Angel-Hair/inkmill.git
 [submodule "contrast"]
 	path = contrast
 	url = https://github.com/niklasbuschmann/contrast-zola.git
