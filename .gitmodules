@@ -391,6 +391,9 @@
 [submodule "zolanight"]
 	path = zolanight
 	url = https://github.com/mxaddict/zolanight
+[submodule "linen"]
+	path = linen
+	url = https://github.com/hmemcpy/zola-theme-linen.git
 [submodule "Persona-Zola-Theme"]
 	path = persona
 	url = https://github.com/hanson-hschang/Persona-Zola-Theme.git
@@ -485,3 +488,15 @@
 [submodule "quoteboard"]
 	path = quoteboard
 	url = https://github.com/faasss/zola-theme-quoteboard
+[submodule "pantry-card"]
+	path = pantry-card
+	url = https://github.com/biomixa/pantry-card.git
+[submodule "inkmill"]
+	path = inkmill
+	url = https://github.com/Angel-Hair/inkmill.git
+[submodule "contrast"]
+	path = contrast
+	url = https://github.com/niklasbuschmann/contrast-zola.git
+[submodule "awwweb-theme-for-zola"]
+	path = awwweb-theme-for-zola
+	url = https://github.com/sergeyieffe/awwweb-theme-for-zola.git
