@@ -482,3 +482,6 @@
 [submodule "wiki-like"]
 	path = wiki-like
 	url = https://github.com/aterenin/wiki-like.git
+[submodule "awwweb-theme-for-zola"]
+	path = awwweb-theme-for-zola
+	url = https://github.com/sergeyieffe/awwweb-theme-for-zola.git
