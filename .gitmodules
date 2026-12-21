@@ -482,6 +482,9 @@
 [submodule "wiki-like"]
 	path = wiki-like
 	url = https://github.com/aterenin/wiki-like.git
+[submodule "pantry-card"]
+	path = pantry-card
+	url = https://github.com/biomixa/pantry-card.git
 [submodule "inkmill"]
 	path = inkmill
 	url = https://github.com/Angel-Hair/inkmill.git
