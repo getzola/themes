@@ -485,3 +485,12 @@
 [submodule "pantry-card"]
 	path = pantry-card
 	url = https://github.com/biomixa/pantry-card.git
+[submodule "inkmill"]
+	path = inkmill
+	url = https://github.com/Angel-Hair/inkmill.git
+[submodule "contrast"]
+	path = contrast
+	url = https://github.com/niklasbuschmann/contrast-zola.git
+[submodule "awwweb-theme-for-zola"]
+	path = awwweb-theme-for-zola
+	url = https://github.com/sergeyieffe/awwweb-theme-for-zola.git
