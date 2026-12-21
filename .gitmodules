@@ -485,3 +485,6 @@
 [submodule "contrast"]
 	path = contrast
 	url = https://github.com/niklasbuschmann/contrast-zola.git
+[submodule "awwweb-theme-for-zola"]
+	path = awwweb-theme-for-zola
+	url = https://github.com/sergeyieffe/awwweb-theme-for-zola.git
