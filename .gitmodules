@@ -271,8 +271,8 @@
 	url = https://github.com/harrymkt/zluinav
 [submodule "linkita"]
 	path = linkita
-	url = https://codeberg.org/salif/linkita.git
-	branch = linkita
+	url = https://github.com/salif/linkita.git
+	branch = main
 [submodule "re137"]
 	path = re137
 	url = git@github.com:tinikov/re137.git
@@ -352,9 +352,6 @@
 [submodule "marisa-theme"]
 	path = marisa-theme
 	url = https://codeberg.org/bitinn/marisa-theme.git
-[submodule "zola-no-style-please"]
-	path = zola-no-style-please
-	url = https://git.sr.ht/~gumxcc/zola-no-style-please
 [submodule "kirifuji"]
 	path = kirifuji
 	url = https://codeberg.org/yukari/kirifuji-zola.git
@@ -397,3 +394,106 @@
 [submodule "linen"]
 	path = linen
 	url = https://github.com/hmemcpy/zola-theme-linen.git
+[submodule "Persona-Zola-Theme"]
+	path = persona
+	url = https://github.com/hanson-hschang/Persona-Zola-Theme.git
+[submodule "colorized"]
+	path = colorized
+	url = https://git.colorized.life/demo.colorized.life.git
+[submodule "still"]
+	path = still
+	url = https://github.com/wjianbo/zola-theme-still.git
+[submodule "broadside"]
+	path = broadside
+	url = https://github.com/nsrosenqvist/broadside
+[submodule "harmless"]
+	path = harmless
+	url = https://github.com/e4779/zola-harmless.git
+[submodule "avel"]
+	path = avel
+	url = https://github.com/kako-jun/avel.git
+[submodule "press-start"]
+	path = press-start
+	url = https://github.com/brandonhon/press-start.git
+[submodule "zola-suckless-theme"]
+	path = zola-suckless-theme
+	url = https://github.com/enzv/zola-suckless-theme.git
+[submodule "devlab-theme"]
+	path = devlab-theme
+	url = https://codeberg.org/ripetitor/devlab-theme.git
+[submodule "zola-quiet"]
+	path = zola-quiet
+	url = https://github.com/johnnybravo-xyz/zola-quiet.git
+[submodule "volks-typo"]
+	path = volks-typo
+	url = https://gitlab.com/tisgoud/zola-volks-typo-theme
+[submodule "tapestry"]
+	path = tapestry
+	url = https://github.com/anirbanbasu/tapestry.git
+[submodule "zola-astroplate"]
+	path = zola-astroplate
+	url = https://github.com/worrydont/zola-astroplate.git
+	branch = main
+[submodule "simplepod"]
+	path = simplepod
+	url = https://github.com/cbrake/simplepod
+[submodule "zulqer"]
+	path = zulqer
+	url = https://github.com/menzil/zulqer.git
+[submodule "audrey"]
+	path = audrey
+	url = https://git.colorized.life/demo.audreyrue.net.git
+[submodule "blythe"]
+	path = blythe
+	url = https://git.colorized.life/demo.blythebluebell.net.git
+[submodule "catcrew"]
+	path = catcrew
+	url = https://git.colorized.life/demo.catcrew.studio.git
+[submodule "hela"]
+	path = hela
+	url = https://git.colorized.life/demo.helaardstrom.net.git
+[submodule "kaito"]
+	path = kaito
+	url = https://git.colorized.life/demo.kaitokawasaka.net.git
+[submodule "kawasaka"]
+	path = kawasaka
+	url = https://git.colorized.life/demo.kawasaka.net.git
+[submodule "brtl"]
+	path = brtl
+	url = https://gitlab.com/dmausyVMBCAD/brtl
+[submodule "arabesque"]
+	path = arabesque
+	url = https://github.com/ArabesqueLabs/zola-theme-arabesque.git
+[submodule "readable-resume"]
+	path = readable-resume
+	url = https://github.com/supertj/zola-readable-resume.git
+[submodule "helloblog"]
+	path = helloblog
+	url = https://github.com/Cnkrru/zola-theme-helloblog.git
+[submodule "steadfast"]
+	path = steadfast
+	url = https://github.com/ello-lithuania/steadfast-zola.git
+[submodule "saascity-launch"]
+	path = saascity-launch
+	url = https://github.com/nyyhao/zola-saascity-launch.git
+[submodule "void"]
+	path = void
+	url = https://github.com/1eedaegon/zola-theme-void.git
+[submodule "zola-kronos"]
+	path = zola-kronos
+	url = https://github.com/vermaneerajin/zola-kronos.git
+[submodule "wiki-like"]
+	path = wiki-like
+	url = https://github.com/aterenin/wiki-like.git
+[submodule "pantry-card"]
+	path = pantry-card
+	url = https://github.com/biomixa/pantry-card.git
+[submodule "inkmill"]
+	path = inkmill
+	url = https://github.com/Angel-Hair/inkmill.git
+[submodule "contrast"]
+	path = contrast
+	url = https://github.com/niklasbuschmann/contrast-zola.git
+[submodule "awwweb-theme-for-zola"]
+	path = awwweb-theme-for-zola
+	url = https://github.com/sergeyieffe/awwweb-theme-for-zola.git
