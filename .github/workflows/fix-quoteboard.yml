@@ -1,0 +1,24 @@
+name: fix-quoteboard
+on:
+  push:
+    branches: [add-quoteboard-theme]
+    paths: ['.github/workflows/fix-quoteboard.yml']
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: add-quoteboard-theme
+      - name: Fix quoteboard gitlink
+        run: |
+          git config user.name faasss
+          git config user.email faasss@users.noreply.github.com
+          git rm --cached quoteboard
+          git update-index --add --cacheinfo 160000,433c06a25daa1b7971ef8a51eb449c63f29c4ea9,quoteboard
+          git rm .github/workflows/fix-quoteboard.yml
+          git ls-files -s quoteboard
+          git commit -m "Update quoteboard submodule (add [author] to theme.toml)"
+          git push origin HEAD:add-quoteboard-theme
