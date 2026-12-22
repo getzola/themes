@@ -497,3 +497,6 @@
 [submodule "awwweb-theme-for-zola"]
 	path = awwweb-theme-for-zola
 	url = https://github.com/sergeyieffe/awwweb-theme-for-zola.git
+[submodule "zola-twm"]
+	path = zola-twm
+	url = https://github.com/sebcossu/zola-twm.git
