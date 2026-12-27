@@ -497,3 +497,9 @@
 [submodule "awwweb-theme-for-zola"]
 	path = awwweb-theme-for-zola
 	url = https://github.com/sergeyieffe/awwweb-theme-for-zola.git
+[submodule "vellum"]
+	path = vellum
+	url = https://github.com/arcanist-sh/vellum.git
+[submodule "brutalist-blueprint"]
+	path = brutalist-blueprint
+	url = https://github.com/arcanist-sh/brutalist-blueprint.git
