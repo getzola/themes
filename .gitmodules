@@ -500,3 +500,9 @@
 [submodule "caret"]
 	path = caret
 	url = https://github.com/recluzegeek/zola-caret.git
+[submodule "seijaku"]
+	path = seijaku
+	url = https://github.com/raskell-io/seijaku.git
+[submodule "zola-twm"]
+	path = zola-twm
+	url = https://github.com/sebcossu/zola-twm.git
