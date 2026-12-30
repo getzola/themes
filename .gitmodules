@@ -506,3 +506,6 @@
 [submodule "zola-twm"]
 	path = zola-twm
 	url = https://github.com/sebcossu/zola-twm.git
+[submodule "press-kit"]
+	path = press-kit
+	url = https://github.com/LaunchYay/zola-press-kit.git
